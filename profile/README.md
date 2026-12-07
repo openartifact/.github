@@ -30,7 +30,7 @@ npm · PyPI · Maven · Docker/OCI · Helm · Debian · RPM · Go · Cargo · Nu
 - Federation between instances; blob replication, rebuild from storage and a disaster recovery runbook
 - Declarative configuration from YAML with `oa apply`
 - Signed APT and RPM metadata; vulnerability (OSV, Trivy, Grype), license and secret scans; CycloneDX/SPDX SBOMs
-- Storage: filesystem, S3, GCS, Azure, OCI
+- Storage: filesystem, S3, GCS, Azure, OCI, GitHub Actions cache (ephemeral CI)
 - Webhooks, cleanup policies, quotas, audit log, backups, Prometheus metrics, OpenTelemetry
 - White-label branding; MCP endpoint for AI agents
 - Fuzzing with ClusterFuzzLite; signed releases with SBOM and build provenance
